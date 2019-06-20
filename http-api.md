@@ -75,12 +75,88 @@ example:
 
 
 #### DP尺寸
+method: dpsize
+
+http请求：
+post  /api/v1/dpsize
+
+example:
+请求body:
+```json
+{
+  "req_id":1,
+  "data":{
+      "DomSupplier":"公司A",
+      "DpSupplier":"公司B",
+      "ProductCn":"2395739",
+      "LRstationDifference":"wfa1w35",
+      "Length":523.00,
+      "Width":342.10,
+      "LongSideAngle":320.0,
+      "ShortSideAngle":78.0,
+      "Angle1":33.2,
+      "Angle2":89.2,
+      "Angle3":23.43,
+      "Angle4":903.325,
+      "DX":234.5,
+      "DY":35.2,
+      "DR":27.09
+  }
+}
+```
+应答body:
+```json
+{
+  "req_id":1,
+  "rescode":0,
+  "result":null
+}
+```
+
+
 
 
 #### Dom尺寸
 
+method: domsize
 
+http请求：
+post  /api/v1/domsize
+
+example:
+请求body:
+```json
+{
+  "req_id":1,
+  "data":{
+      "DomSupplier":"公司A",
+      "DpSupplier":"公司B",
+      "ProductCn":"2395739",
+      "LRstationDifference":"wfa1w35",
+      "Length":523.00,
+      "Width":342.10,
+      "LongSideAngle":320.0,
+      "ShortSideAngle":78.0,
+      "Angle1":33.2,
+      "Angle2":89.2,
+      "Angle3":23.43,
+      "Angle4":903.325,
+      "DX":234.5,
+      "DY":35.2,
+      "DR":27.09
+  }
+}
+```
+应答body:
+```json
+{
+  "req_id":1,
+  "rescode":0,
+  "result":null
+}
+```
 
 
 ## 参数更新（Param update）API
+
 
