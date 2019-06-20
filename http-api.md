@@ -159,4 +159,20 @@ example:
 
 ## 参数更新（Param update）API
 
+#### 吸料引导参数
+method: param-material-input-guidance 
+
+http请求：
+post  /api/v1/param-material-input-guidance
+
+
+
+
+
+#### 送料参数
+
+method: param-send-material
+
+http请求：
+post  /api/v1/param-send-material
 
