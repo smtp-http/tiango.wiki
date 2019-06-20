@@ -165,8 +165,49 @@ method: param-material-input-guidance
 http请求：
 post  /api/v1/param-material-input-guidance
 
-
-
+example:
+请求body:
+```json
+{
+  "req_id":1,
+  "data":{
+        "PhotoDelay":3.24,
+        "CompensationX1":8.1,
+        "CompensationY1":3.0,
+        "CompensationR1":7.0,
+        "CompensationX2":7.0,
+        "CompensationY2":7.0,
+        "CompensationR2":7.0,
+        "CompensationX3":7.0,
+        "CompensationY3":7.0,
+        "CompensationR3":7.0,
+        "CompensationX4":7.0,
+        "CompensationY4":7.0,
+        "CompensationR4":7.0,
+        "MaterialInputReferenceX":7.0,
+        "MaterialInputReferenceY":7.0,
+        "MaterialInputReferenceZ":7.0,
+        "MaterialInputReferenceR":7.0,
+        "FallingInitialSpeed":7.0,
+        "FallingAcceleration":7.0,
+        "FallingDeceleration":7.0,
+        "FallingSpeed":7.0,
+        "PutOnTableInitialSpeed":7.0,
+        "PutOnTableAcceleration":7.0,
+        "PutOnTableDeceleration":7.0,
+        "PutOnTableSpeed":7.0,
+        "MaterialInputDelay":7.0
+  }
+}
+```
+应答body:
+```json
+{
+  "req_id":1,
+  "rescode":0,
+  "result":null
+}
+```
 
 
 #### 送料参数
@@ -175,4 +216,56 @@ method: param-send-material
 
 http请求：
 post  /api/v1/param-send-material
+
+
+example:
+请求body:
+```json
+{
+  "req_id":1,
+  "data":{
+               "SendMaterialSpeed" :  0.7,
+        "StopDelay" :  0.7,
+        "FitBenchmarkX" :  0.7,
+        "FitBenchmarkY" :  0.7,
+        "FitBenchmarkZ" :  0.7,
+        "FitBenchmarkR" :  0.7,
+        "CameraHeight" :  0.7,
+        "FitCompensationX" :  0.7,
+        "FitCompensationY" :  0.7,
+        "FitCompensationZ" :  0.7,
+        "FitCompensationR" :  0.7,
+        "RemoveFitInitialSpeed" :  0.7,
+        "RemoveFitAcceleration" :  0.7,
+        "RemoveFitDeceleration" :  0.7,
+        "RemoveFitSpeed" :  0.7,
+        "ReturnInitialSpeed" :  0.7,
+        "ReturnAcceleration" :  0.7,
+        "ReturnDeceleration" :  0.7,
+        "ReturnSpeed" :  0.7,
+        "GotoPhotoInitialSpeed" :  0.7,
+        "GotoPhotoAcceleration" :  0.7,
+        "GotoPhotoDeceleration" :  0.7,
+        "GotoPhotoSpeed" :  0.7,
+        "FitInitialSpeed" :  0.7,
+        "FitAcceleration" :  0.7,
+        "FitDeceleration" :  0.7,
+        "FitSpeed" :  0.7,
+        "PutOnTableInitialSpeed" :  0.7,
+        "PutOnTableAcceleration" :  0.7,
+        "PutOnTableDeceleration" :  0.7,
+        "PutOnTableSpeed" :  0.7,
+        "BlowingHeight" :  0.7,
+        "AdjustmentTimes"  : 700
+  }
+}
+```
+应答body:
+```json
+{
+  "req_id":1,
+  "rescode":0,
+  "result":null
+}
+```
 
