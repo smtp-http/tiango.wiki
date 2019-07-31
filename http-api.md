@@ -45,7 +45,7 @@ example:
   "data":{
       "DomSupplier":"公司A",
       "DpSupplier":"公司B",
-      "ProductCn":"2395739",
+      "ProductCn":2395739,
       "LRstationDifference":"wfa1w35",
       "A_B":3.1242,
       "B_D":31.315,
@@ -88,7 +88,7 @@ example:
   "data":{
       "DomSupplier":"公司A",
       "DpSupplier":"公司B",
-      "ProductCn":"2395739",
+      "ProductCn":2395739,
       "LRstationDifference":"wfa1w35",
       "Length":523.00,
       "Width":342.10,
@@ -131,7 +131,7 @@ example:
   "data":{
       "DomSupplier":"公司A",
       "DpSupplier":"公司B",
-      "ProductCn":"2395739",
+      "ProductCn":2395739,
       "LRstationDifference":"wfa1w35",
       "Length":523.00,
       "Width":342.10,
