@@ -42,6 +42,7 @@ example:
 ```json
 {
   "req_id":1,
+  "result":"OK",
   "data":{
       "DomSupplier":"公司A",
       "DpSupplier":"公司B",
@@ -128,6 +129,7 @@ example:
 ```json
 {
   "req_id":1,
+  "result":"NG",
   "data":{
       "DomSupplier":"公司A",
       "DpSupplier":"公司B",
