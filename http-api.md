@@ -162,10 +162,10 @@ example:
 ## 参数更新（Param update）API
 
 #### 吸料引导参数
-method: param-material-input-guidance 
+method: param_material_input_guidance 
 
 http请求：
-post  /api/v1/param-material-input-guidance
+post  /api/v1/param_material_input_guidance
 
 example:
 请求body:
@@ -358,7 +358,9 @@ example:
 ```json
 {
   "req_id":1,
-  "data":null
+  "data":{
+       "duration":1.0
+  }
 }
 
 ```
