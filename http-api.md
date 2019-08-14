@@ -373,6 +373,7 @@ duration 单位（分钟）
   "req_id":1,
   "rescode":0,
   "result":{
+        "Count":1000,
         "A_B" :  100,
         "C_D" :  12,
         "E_F" :  120,
