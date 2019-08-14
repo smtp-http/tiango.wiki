@@ -214,10 +214,10 @@ example:
 
 #### 送料参数
 
-method: param-send-material
+method: param_send_material
 
 http请求：
-post  /api/v1/param-send-material
+post  /api/v1/param_send_material
 
 
 example:
@@ -276,10 +276,10 @@ example:
 ## 参数设置
 
 #### 设置系统参数
-method: sys-param-set
+method: sys_param_set
 
 http请求：
-post  /api/v1/sys-param-set
+post  /api/v1/sys_param_set
 
 
 example:
@@ -310,10 +310,10 @@ example:
 ```
 
 #### 获取系统参数
-method: sys-param-set
+method: sys_param_get
 
 http请求：
-post  /api/v1/sys-param-set
+post  /api/v1/sys_param_get
 
 
 example:
@@ -350,7 +350,7 @@ example:
 method: concentric_rate
 
 http请求：
-post  /api/v1/concentric-rate
+post  /api/v1/concentric_rate
 
 
 example:
