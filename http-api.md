@@ -359,11 +359,12 @@ example:
 {
   "req_id":1,
   "data":{
-       "duration":1.0
+       "duration":120
   }
 }
 
 ```
+duration 单位（分钟）
 
 
 应答body:
