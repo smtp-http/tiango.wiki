@@ -273,9 +273,9 @@ example:
 
 
 
-##参数设置
+## 参数设置
 
-####设置系统参数
+#### 设置系统参数
 method: sys-param-set
 
 http请求：
@@ -309,7 +309,7 @@ example:
 }
 ```
 
-####获取系统参数
+#### 获取系统参数
 method: sys-param-set
 
 http请求：
@@ -344,5 +344,40 @@ example:
 ```
 
 
-##分析结果
+## 分析结果
+
+#### 同心率统计分析（Concentric rate statistical analysis）
+method: concentric_rate
+
+http请求：
+post  /api/v1/concentric-rate
+
+
+example:
+请求body:
+```json
+{
+  "req_id":1,
+  "data":null
+}
+
+```
+
+
+应答body:
+```json
+{
+  "req_id":1,
+  "rescode":0,
+  "result":{
+        "A_B" :  100,
+        "C_D" :  12,
+        "E_F" :  120,
+        "G_H" :  300
+  }
+}
+```
+
+
+
 
