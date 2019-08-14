@@ -271,3 +271,78 @@ example:
 }
 ```
 
+
+
+##参数设置
+
+####设置系统参数
+method: sys-param-set
+
+http请求：
+post  /api/v1/sys-param-set
+
+
+example:
+请求body:
+```json
+{
+  "req_id":1,
+  "data":{
+        "LowerTolerance" :  -4.7,
+        "UpperTolerance" :  5.2,
+        "MailAddr" :  "zhangsan@163.com",
+        "Code" :  "123456",
+        "SmtpServer" :  "smtp@163.com",
+        "YieldThresholdValue" :  0.998
+  }
+}
+
+```
+
+
+应答body:
+```json
+{
+  "req_id":1,
+  "rescode":0,
+  "result":null
+}
+```
+
+####获取系统参数
+method: sys-param-set
+
+http请求：
+post  /api/v1/sys-param-set
+
+
+example:
+请求body:
+```json
+{
+  "req_id":1,
+  "data":null
+}
+
+```
+
+
+应答body:
+```json
+{
+  "req_id":1,
+  "rescode":0,
+  "result":{
+        "LowerTolerance" :  -4.7,
+        "UpperTolerance" :  5.2,
+        "MailAddr" :  "zhangsan@163.com",
+        "Code" :  "123456",
+        "SmtpServer" :  "smtp@163.com",
+        "YieldThresholdValue" :  0.998
+  }
+}
+```
+
+
+##分析结果
+
