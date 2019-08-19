@@ -388,11 +388,11 @@ duration 单位（分钟）
 ```
 
 
-#### Domsize统计分析（domsize statistical analysis）
-method: domsize_count
+#### Domsize and dpsize统计分析（domsize and dpsize statistical analysis）
+method: domsize_dpsize_count
 
 http请求：
-post  /api/v1/domsize_count
+post  /api/v1/domsize_dpsize_count
 
 
 example:
@@ -415,41 +415,11 @@ duration 单位（分钟）
   "req_id":1,
   "rescode":0,
   "result":{
-        "Count":1000,
-        "OkTotal" :  100
+        "DomCount":1000,
+        "DomOkTotal" :  100,
+        "DpCount":800,
+        "DpOkTotal":120
   }
 }
 ```
 
-#### Dpsize统计分析（dpsize statistical analysis）
-method: dpsize_count
-
-http请求：
-post  /api/v1/dpsize_count
-
-
-example:
-请求body:
-```json
-{
-  "req_id":1,
-  "data":{
-       "duration":120
-  }
-}
-
-```
-duration 单位（分钟）
-
-
-应答body:
-```json
-{
-  "req_id":1,
-  "rescode":0,
-  "result":{
-        "Count":1000,
-        "OkTotal" :  100
-  }
-}
-```
