@@ -439,7 +439,7 @@ example:
   "data":{
        "duration":120,
        "CarrierCode":"sn122424977",
-       "StationNo":5
+       "PointNo":5
   }
 }
 
