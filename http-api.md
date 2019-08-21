@@ -423,3 +423,40 @@ duration 单位（分钟）
 }
 ```
 
+
+#### Carrier and Point 良率统计（Carrier and Point yield statistical）
+method: carrier_point_yield
+
+http请求：
+post  /api/v1/domsize_dpsize_count
+
+
+example:
+请求body:
+```json
+{
+  "req_id":1,
+  "data":{
+       "duration":120,
+       "CarrierCode":"sn122424977",
+       "StationNo":5
+  }
+}
+
+```
+duration 单位（分钟）
+
+
+应答body:
+```json
+{
+  "req_id":1,
+  "rescode":0,
+  "result":{
+        "Count":1000,
+        "Yield":0.998
+  }
+}
+```
+
+
