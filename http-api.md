@@ -428,7 +428,7 @@ duration 单位（分钟）
 method: carrier_point_yield
 
 http请求：
-post  /api/v1/domsize_dpsize_count
+post  /api/v1/carrier_point_yield
 
 
 example:
